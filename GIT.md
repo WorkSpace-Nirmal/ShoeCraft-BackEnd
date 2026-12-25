@@ -35,3 +35,11 @@ git branch | ForEach-Object {
         git branch -D $branch
     }
 }
+
+
+fetch to no branch ==============================
+
+git init -b main
+git remote add origin https://github.com/WorkSpace-Nirmal/ShoeCraft-BackEnd.git
+git fetch origin
+git branch -a
